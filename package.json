@@ -1,0 +1,6 @@
+{
+ "name":"linear-models-lab","version":"1.0.0","type":"module","private":true,
+ "scripts":{"build":"node build.mjs"},
+ "dependencies":{"ml-matrix":"6.12.1","jstat":"1.9.6"},
+ "devDependencies":{"esbuild":"0.25.5"}
+}
