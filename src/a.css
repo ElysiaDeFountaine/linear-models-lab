@@ -1,0 +1,52 @@
+.a-switch{display:flex;flex-direction:column;gap:7px;margin:13px 0 22px}
+.a-switch button{text-align:left}
+.a-switch span{font-weight:700;margin-right:8px}
+.a-pick{justify-content:space-between;gap:4px}
+.a-presets{display:flex;flex-wrap:wrap;gap:6px}
+.a-presets button{padding:7px 10px}
+.a-open{color:var(--acc)}
+.a-figures{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:12px;margin-top:16px}
+.a-figures figure{padding:12px 9px 8px;border:1px solid var(--line);border-radius:12px;min-width:0}
+.a-figures figcaption{margin-bottom:5px}
+#a-scatter [data-point]{touch-action:none;cursor:grab;outline:none}
+#a-scatter [data-point]:active{cursor:grabbing}
+#a-scatter [data-point] text{font:600 10.5px Arial,sans-serif;fill:white;user-select:none}
+#a-scatter .a-ring{fill:none;stroke:transparent;stroke-width:2}
+#a-scatter [aria-pressed=true] .a-ring{stroke:#215faf}
+#a-scatter [data-point]:focus-visible .a-ring{stroke:#143451;stroke-width:3;stroke-dasharray:5 2}
+#a-projection{display:flex;flex-direction:column;align-items:center}
+#a-projection svg{max-width:287px}
+.a-lengths{font-weight:550;color:var(--muted);font-size:14px;margin-top:5px}.a-pyth{color:var(--muted);font-size:14px;text-align:center;line-height:1.55}
+.a-pyth b{color:var(--acc);font-weight:600}
+.a-current{background:var(--pale);color:var(--acc)}
+#a-shift-wrap{max-width:430px}
+.a-tol{margin-top:12px}
+@media(max-width:1020px){
+  .a-stage .controls{display:grid;grid-template-columns:1fr 1fr;gap:10px 24px;align-items:center}
+  .a-stage .controls h2,.a-stage .controls .muted{grid-column:1/-1}
+  .a-stage .controls .muted{padding-top:9px;margin:0}
+  .a-stage .field{margin:0}
+  .a-switch{flex-direction:row;flex-wrap:wrap;margin:0;gap:5px}
+  .a-switch button{padding:6px 9px}
+  .a-switch span{margin-right:2px}
+}
+@media(max-width:740px){
+  .a-stage .controls{gap:12px}
+  .a-pick,.a-switch,.a-presets{grid-column:1/-1}
+  .a-switch button{flex:auto;text-align:center;padding:7px 4px}
+  .a-switch span{display:none}
+  #a-scatter text{font-size:15px}
+  #a-scatter [data-point] text{font-size:12px}
+  #a-scatter [data-point] circle:first-child{r:19px}
+  #a-scatter [data-point] circle:last-of-type{r:10px}
+  #a-scatter .a-ring{r:13px}
+  .a-pick button{width:17%;height:38px}
+  .a-stage .field{grid-template-columns:1fr 60px}
+  .a-stage .field label{font-size:13px}
+  .a-stage .field input[type=number]{padding:5px 1px}
+  .a-presets button{flex:1}
+  .a-figures{grid-template-columns:1fr}
+  .a-figures figure{width:100%;max-width:445px;margin:auto}
+  .a-stage .metrics{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .a-stage .metrics div{padding:8px 12px}
+}
